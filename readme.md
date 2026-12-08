@@ -219,6 +219,7 @@ If you find this list helpful, give it a ⭐ on GitHub, share it, and contribute
 | [uqlm](https://github.com/cvs-health/uqlm) | `hallucination` | UQLM: Uncertainty Quantification for Language Models, is a Python package for UQ-based LLM hallucination detection. |
 | [llm-guard](https://github.com/protectai/llm-guard) | `all` | The Security Toolkit for LLM Interactions. |
 | [any-guardrail](https://github.com/mozilla-ai/any-guardrail)|`all`|A single interface to use different guardrail models. Switch between different guardrail providers, without changing your code. |
+| [Browser use Permission Layer](https://github.com/49Agents/browser-use-permission-layer) | `security-and-privacy` | Guardrail for browser-driving agents: lets safe steps through and asks a person before steps that pay, send, delete, upload or accept terms. |
 
 
 
