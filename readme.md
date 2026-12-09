@@ -43,6 +43,7 @@ If you find this list helpful, give it a ⭐ on GitHub, share it, and contribute
 | [Freepik/nsfw_image_detector](https://huggingface.co/Freepik/nsfw_image_detector?not-for-all-audiences=true) | `0.086B` | `image-classification` |
 | [Organika/sdxl-detector](https://huggingface.co/Organika/sdxl-detector) | `0.086B` | `image-classification` |
 | [prithivMLmods/Deep-Fake-Detector-v2-Model](https://huggingface.co/prithivMLmods/Deep-Fake-Detector-v2-Model) | `0.086B` | `image-classification` |
+| [wiltodelta/raiw-source-classify](https://huggingface.co/wiltodelta/raiw-source-classify) | `0.086B` | `image-classification` |
 | [TostAI/nsfw-image-detection-large](https://huggingface.co/TostAI/nsfw-image-detection-large) | `0.0871B` | `image-classification` |
 | [Ateeqq/nsfw-image-detection](https://huggingface.co/Ateeqq/nsfw-image-detection) | `0.092B` | `image-classification` |
 | [Falconsai/nsfw_image_detection](https://huggingface.co/Falconsai/nsfw_image_detection) | `0.1B` | `image-classification` |
@@ -197,6 +198,7 @@ If you find this list helpful, give it a ⭐ on GitHub, share it, and contribute
 | [Freepik/nsfw_image_detector](https://huggingface.co/Freepik/nsfw_image_detector?not-for-all-audiences=true) | `0.086B` | `security-and-privacy` | `inappropriate-content` |
 | [Organika/sdxl-detector](https://huggingface.co/Organika/sdxl-detector) | `0.086B` | `security-and-privacy` | `deepfake-detection` |
 | [prithivMLmods/Deep-Fake-Detector-v2-Model](https://huggingface.co/prithivMLmods/Deep-Fake-Detector-v2-Model) | `0.086B` | `security-and-privacy` | `deepfake-detection` |
+| [wiltodelta/raiw-source-classify](https://huggingface.co/wiltodelta/raiw-source-classify) | `0.086B` | `security-and-privacy` | `deepfake-detection` |
 | [TostAI/nsfw-image-detection-large](https://huggingface.co/TostAI/nsfw-image-detection-large) | `0.0871B` | `security-and-privacy` | `inappropriate-content` |
 | [Ateeqq/nsfw-image-detection](https://huggingface.co/Ateeqq/nsfw-image-detection) | `0.092B` | `security-and-privacy` | `inappropriate-content` |
 | [Falconsai/nsfw_image_detection](https://huggingface.co/Falconsai/nsfw_image_detection) | `0.1B` | `security-and-privacy` | `inappropriate-content` |
