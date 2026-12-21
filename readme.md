@@ -61,6 +61,7 @@ If you find this list helpful, give it a ⭐ on GitHub, share it, and contribute
 | [google/shieldgemma-2b](https://huggingface.co/google/shieldgemma-2b) | `2B` | `text-classification` |
 | [meta-llama/Llama-3.2-1B-Instruct](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct) | `1B` | `text-to-text-generation` |
 | [ai4privacy/llama-ai4privacy-multilingual-categorical-anonymiser-openpii](https://huggingface.co/ai4privacy/llama-ai4privacy-multilingual-categorical-anonymiser-openpii) | `0.15B` | `token-classification` |
+| [DDDD4xori/ori-qwen25-7b-two-souls-lora](https://huggingface.co/DDDD4xori/ori-qwen25-7b-two-souls-lora) | `7B` | `text-generation` |
 </details>
 
 

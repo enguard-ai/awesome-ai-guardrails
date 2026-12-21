@@ -350,6 +350,15 @@
       "sub_category": ["pii", "competitor-blocking"],
       "description": "osmosis-ai/Osmosis-Structure-0.6B is a 0.6B parameter model that can extract any tokens from text.",
       "url": "https://huggingface.co/osmosis-ai/Osmosis-Structure-0.6B"
+    },
+    {
+      "name": "DDDD4xori/ori-qwen25-7b-two-souls-lora",
+      "size": "7B",
+      "task": "text-generation",
+      "category": ["security-and-privacy"],
+      "sub_category": ["prompt-injection", "pii", "sensitive-content"],
+      "description": "4-bit QLoRA DPO guardrail adapter for Qwen/Qwen2.5-7B-Instruct targeting prompt injection, PII/PDPA safety, and ethical alignment with zero safety tax and verifiable Base Mainnet AI-BOM provenance.",
+      "url": "https://huggingface.co/DDDD4xori/ori-qwen25-7b-two-souls-lora"
     }
   ]
 }
