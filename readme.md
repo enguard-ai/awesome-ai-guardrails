@@ -216,6 +216,7 @@ If you find this list helpful, give it a ⭐ on GitHub, share it, and contribute
 | [Armorer Guard](https://github.com/ArmorerLabs/Armorer-Guard) | `security-and-privacy` | Local Rust scanner and MCP proxy for AI-agent prompt injection, credential leakage, exfiltration, and risky tool-call arguments. |
 | [guardrails](https://github.com/guardrails-ai/guardrails) | `all` | Adding guardrails to large language models. |
 | [NeMo-Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) | `all` | NeMo Guardrails is an open-source toolkit for easily adding programmable guardrails to LLM-based conversational systems. |
+| [nyxsynth-mcp](https://github.com/NyxSynth/nyxsynth-mcp) | `security-and-privacy` | Zero-dependency Python 3.12 MCP server and HTTP 402 SDK enforcing crash-safe SQLite WAL spend limits, allowlists, and a 1-call emergency kill switch for autonomous AI agents (MIT, PyPI). |
 | [uqlm](https://github.com/cvs-health/uqlm) | `hallucination` | UQLM: Uncertainty Quantification for Language Models, is a Python package for UQ-based LLM hallucination detection. |
 | [llm-guard](https://github.com/protectai/llm-guard) | `all` | The Security Toolkit for LLM Interactions. |
 | [any-guardrail](https://github.com/mozilla-ai/any-guardrail)|`all`|A single interface to use different guardrail models. Switch between different guardrail providers, without changing your code. |
