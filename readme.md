@@ -219,7 +219,7 @@ If you find this list helpful, give it a ⭐ on GitHub, share it, and contribute
 | [uqlm](https://github.com/cvs-health/uqlm) | `hallucination` | UQLM: Uncertainty Quantification for Language Models, is a Python package for UQ-based LLM hallucination detection. |
 | [llm-guard](https://github.com/protectai/llm-guard) | `all` | The Security Toolkit for LLM Interactions. |
 | [any-guardrail](https://github.com/mozilla-ai/any-guardrail)|`all`|A single interface to use different guardrail models. Switch between different guardrail providers, without changing your code. |
-
+| [CallBrace](https://github.com/gorbenborgen-maker/callbrace) | `security-and-privacy, logic-validation` | Local-first Python protocol-repair and policy-firewall proxy for Ollama, llama.cpp, and LM Studio that repairs malformed JSON tool calls and blocks risky tool arguments across OpenAI, Anthropic, and Responses APIs (Apache-2.0). |
 
 
 ### Closed Source
